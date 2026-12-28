@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Roshail Ahmad, AI Product Engineer</title>
+<meta name="claude:search" content="Portfolio of Roshail Ahmad, an AI product engineer in Islamabad. Opens on a full-screen film that plays as you scroll: an astronaut falling from orbit through strange dimensions, smashing through glass and dropping into the page. Below are his projects two by two, each with a video, then his experience, achievements on 3D cards and an about page. Pale, airy layout with a flowing ribbon line. Also: personal website, developer portfolio.">
+<meta name="description" content="Roshail Ahmad builds AI products with LLM agents, RAG and backend APIs. Winner of the Odoo AI Hackathon 2026.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23e9e9ec'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='8' fill='%23050506'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar"><a class="me" href="#top">Roshail Ahmad</a><nav aria-label="Main"><a class="pill dark" href="mailto:roshailahmad34@gmail.com">Let's talk</a><button class="pill" id="menu" aria-expanded="false" aria-controls="links">Menu</button></nav>
+<div id="links" hidden><a href="#work">Featured work</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#about">About me</a><a href="https://github.com/RoshailAhmad">GitHub</a><a href="https://linkedin.com/in/roshail-ahmad">LinkedIn</a></div></header>
+
+<main id="top">
+<section class="film" id="film">
+  <h1>Roshail Ahmad, AI product engineer</h1>
+  <div class="hold">
+    <canvas id="reel" role="img" aria-label="An astronaut falls from orbit through colourful dimensions, breaks through glass and drops out of the frame"></canvas>
+    <p id="cue">Move or scroll to fall</p>
+  </div>
+</section>
+<canvas id="fall" width="820" height="840" aria-hidden="true"></canvas>
+
+<div class="paper">
+<svg class="ribbon" id="r1" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5a1c"/><stop offset="1" stop-color="#ff9d5c"/></linearGradient></defs><path/></svg>
+<section class="work" id="work">
+  <div class="head"><h2>Featured Work</h2><p>Thirteen projects in AI, full-stack and systems. Open any of them for the full video.</p></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="exp" id="experience">
+  <h2>Where those projects became real experience</h2>
+  <div class="jobs" id="jobs"></div>
+</section>
+
+<section class="wins" id="achievements">
+  <h2>Achievements</h2>
+  <div class="deck">
+    <article class="prize" style="--c:#0c0c10"><div><h3>1st place</h3><p>Odoo AI Hackathon 2026, with LifeLine, a blood bank system</p></div></article>
+    <article class="prize" style="--c:#2438e0"><div><h3>Top 100 of 5,000+</h3><p>AI SkillBridge, four rounds. Won an agentic AI internship and a laptop</p></div></article>
+    <article class="prize" style="--c:#7a2be0"><div><h3>IEEE x NUCES</h3><p>AI Project Exhibition 2026, presenting AI traffic signal control</p></div></article>
+  </div>
+</section>
+</div>
+
+<section class="about" id="about">
+  <div class="in">
+    <h2>About me</h2>
+    <div class="cols">
+      <p class="big">I'm Roshail, a software engineering student in Islamabad who builds AI products people can actually use.</p>
+      <div><p>Most of my work sits between the model and the person: retrieval that cites its source, agents that know when to stop, and APIs that hold up under load.</p></div>
+    </div>
+    <dl><div><dt>Studying</dt><dd>BS Software Engineering, FAST NUCES, 2024 to 2028</dd></div></dl>
+    <a class="mail" href="mailto:roshailahmad34@gmail.com">roshailahmad34@gmail.com</a>
+    <footer><a href="https://github.com/RoshailAhmad">GitHub</a><a href="https://linkedin.com/in/roshail-ahmad">LinkedIn</a><span>Islamabad, Pakistan</span></footer>
+  </div>
+</section>
+</main>
+<dialog id="show" aria-labelledby="s-name"></dialog>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
